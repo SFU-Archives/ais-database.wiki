@@ -1,15 +1,10 @@
-<details>
-<summary>Archives Module</summary>
-
-* [Overview](https://github.com/SFU-Archives/ais-database/wiki/Archives-Module)
+[Archives Module](https://github.com/SFU-Archives/ais-database/wiki/Archives-Module)
 * [Accessions](https://github.com/SFU-Archives/ais-database/wiki/Accessions)
 * [Fonds](https://github.com/SFU-Archives/ais-database/wiki/Fonds)
-* [Processing Projects]
-* [Inquiries]
-* [Research Products]
-* [Informal Access Reviews]
-* [Block Reviews]
-
-</details>
+* [Processing Projects](https://github.com/SFU-Archives/ais-database/wiki/Processing-Projects)
+* [Inquiries](https://github.com/SFU-Archives/ais-database/wiki/Inquiries)
+* [Research Products]((https://github.com/SFU-Archives/ais-database/wiki/Research-Products)
+* [Informal Access Reviews](https://github.com/SFU-Archives/ais-database/wiki/Informal-Access-Reviews)
+* [Block Reviews](https://github.com/SFU-Archives/ais-database/wiki/Block-Reviews)
 
 [Records Management Module](rm-module.md)
