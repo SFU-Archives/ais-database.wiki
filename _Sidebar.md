@@ -1,5 +1,5 @@
 <details>
-<summary>**Archives Module**</summary>
+<summary>Archives Module</summary>
 
 * Overview
 * [Accessions](https://github.com/SFU-Archives/ais-database/wiki/Accessions)
