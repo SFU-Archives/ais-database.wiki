@@ -1,6 +1,7 @@
 <details>
-<summary>[Archives Module](https://github.com/SFU-Archives/ais-database/wiki/Archives-Module)</summary>
+<summary>**Archives Module**</summary>
 
+* Overview
 * [Accessions](https://github.com/SFU-Archives/ais-database/wiki/Accessions)
 * [Fonds](https://github.com/SFU-Archives/ais-database/wiki/Fonds)
 * [Processing Projects]
@@ -9,6 +10,6 @@
 * [Informal Access Reviews]
 * [Block Reviews]
 
-<details>
+</details>
 
 [Records Management Module](rm-module.md)
