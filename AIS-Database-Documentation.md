@@ -1,1 +1,0 @@
-SFU Archives uses its custom-built AIS (Archives Information System) FileMaker database to support internal administrative and program activities. The system and its documentation is organized into separate modules that represent individual but linked FileMaker database files.
