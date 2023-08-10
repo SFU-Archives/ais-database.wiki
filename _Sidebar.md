@@ -1,7 +1,7 @@
 <details>
 <summary>Archives Module</summary>
 
-* Overview
+* [Overview](https://github.com/SFU-Archives/ais-database/wiki/Archives-Module)
 * [Accessions](https://github.com/SFU-Archives/ais-database/wiki/Accessions)
 * [Fonds](https://github.com/SFU-Archives/ais-database/wiki/Fonds)
 * [Processing Projects]
