@@ -25,12 +25,12 @@ From any project **View** or **List** screen:
 
 ## Data entry screen
 The **Data entry** screen gives the core set of required fields for a [[Processing Project]] record.
-- `Name`
-- `Fonds affected`
-- `Accessions`
-- `Description`
-- `Archivist responsible`
-- `Date started`
+- [[Edit Processing Project Fields#name|Name]]
+- [[Edit Processing Project Fields#fonds-affected|Fonds affected]]
+- [[Edit Processing Project Fields#accessions|Accessions]]
+- [[Edit Processing Project Fields#description|Description]]
+- [[Edit Processing Project Fields#archivist-responsible|Archivist responsible]]
+- [[Edit Processing Project Fields#date-started|Date started]]
 
 See [[Edit Processing Project Fields]] for field descriptions / guidance.
 
