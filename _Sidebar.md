@@ -4,7 +4,7 @@
 [[Home]]
 
 <details>
-  <summary><b>Archives Module</b></summary>
+  <summary><h4>Archives Module</h4></summary>
 
   <details>
     <summary>Accessions</summary>
@@ -54,21 +54,21 @@
 </details>
 
 <details>
-  <summary><b>RM Module</b></summary>
+  <summary><h4>RM Module</h4></summary>
 </details>
 
 <details>
-  <summary><b>FIPPA Module</b></summary>
+  <summary><h4>FIPPA Module</h4></summary>
 </details>
 
 <details>
-  <summary><b>Repository Module</b></summary>
+  <summary><h4>Repository Module</h4></summary>
 </details>
 
 <details>
-  <summary><b>Authority control module</b></summary>
+  <summary><h4>Authority control module</h4></summary>
 </details>
 
 <details>
-  <summary><b>Office admin module</b></summary>
+  <summary><h4>Office admin module</h4></summary>
 </details>
