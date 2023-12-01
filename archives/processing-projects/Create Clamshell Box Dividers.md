@@ -36,11 +36,11 @@ You can print individual forms by clicking the `Print` icon in the list entry or
 `Container`
 - Container number of clamshell box.
 
-`File / item title`, `Date range`
-- Title and date range of the file or item.
+`File / item title`
+- Title of the file or item.
 
-`Note`
-- Any other relevant information.
+`Date range`
+- File / item date range.
 
 ![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-divider-add.png)
 
