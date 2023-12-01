@@ -11,8 +11,6 @@
 - [[Processing Project: Reports and Actions]]
 - **Processing Project: Database Structure**
 
-![](https://github.com/SFU-Archives/ais-database/blob/main/diagrams/processing-project.png)
-
 A [[Processing Project]] is a program of work with clear start and end dates to arrange and describe archival records from the backlog of one or more related [[Fonds or Collections|Fonds]]. [[Processing Project]]s are related to other entities throughout the AIS, but especially to entities in the **Archives** and **Repository** modules.
 
 ## Fonds and accessions
@@ -68,5 +66,7 @@ Examples:
 The interface provides a button for registering inputs (`URC Boxes`) and outputs (`Containers`, `Objects`, `AIPs`) as separate entries, as well as a data entry screen for manual registration.
 
 Based on its `ProcessingStats` entries, the project record presents a statistical comparison of extents before and after processing and percentage change.
+
+![](https://github.com/SFU-Archives/ais-database/blob/main/diagrams/processing-project.png)
 
 `Last updated: Dec 1, 2023`
