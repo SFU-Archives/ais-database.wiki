@@ -21,7 +21,7 @@ Print a copy and file it at the beginning of the archival unit stored in the cla
 
 You can print individual forms by clicking the `Print` icon in the list entry or print all by clicking the `Print all` button in the table footer.
 
-![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-Dividers.png)
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-dividers.png)
 
 ## Data entry fields
 `Type of form`
