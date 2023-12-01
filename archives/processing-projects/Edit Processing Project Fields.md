@@ -75,10 +75,11 @@ Typically used only with digital materials.
 - Discuss issues relating to the transfer of the materials (e.g. scripts used to export data from their native systems).
 
 ### Arrangement
-Give information about the rationale for arrangement decisions if more information is needed beyond the **Note on arrangement** in the finding aid.
+- Give information about the rationale for arrangement decisions if more information is needed beyond the **Note on arrangement** in the finding aid.
 
 ### Preservation
-Document conservation actions undertaken on specific materials and flag conditions that require monitoring or may need future actions.
+- Document conservation actions undertaken on specific materials.
+- Flag conditions that require monitoring or may need future actions.
 
 ### Rights
 Use for information relating to access restrictions or copyright, again only if it goes beyond what is already in the finding aid.
