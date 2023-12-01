@@ -11,14 +11,14 @@
 - [[Processing Project: Reports and Actions]]
 - **Processing Project: Database Structure**
 
-A [[Processing Project]] is a program of work with clear start and end dates to arrange and describe archival records from the backlog of one or more related [[Fonds or Collections|Fonds]]. [[Processing Project]]s are related to other entities throughout the AIS, but especially to entities in the **Archives** and **Repository** modules.
+A [[Processing Project]] is a program of work with clear start and end dates to arrange and describe archival records from the backlog of one or more related [[Fonds or Collections|Fonds]]. [[Processing Projects|Processing Project]] are related to other entities throughout the AIS, but especially to entities in the **Archives** and **Repository** modules.
 
 ## Fonds and accessions
-A [[Processing Project]] can be linked to multiple [[Fonds]] and [[Accession]] records; and [[Fonds]] and [[Accession]] can in turn be associated with multiple projects over time.
+A [[Processing Project]] can be linked to multiple [[Fonds]] and [[Accession]] records; and [[Fonds]] and [[Accessions|Accession]] can in turn be associated with multiple projects over time.
 
 Examples:
 - The archivist may decide that materials donated in a single [[Accession]] are better arranged into multiple [[Fonds]].
-- The archivist processes several backlog [[Accession]]s from the same [[Fonds]] in one project.
+- The archivist processes several backlog [[Accessions|Accession]] from the same [[Fonds]] in one project.
 - Different accruals from the same [[Fonds]] are processed separately over time.
 - A single [[Accession]] is broken down and arranged and describe in separate projects over several years.
 
@@ -29,7 +29,7 @@ Calculation fields (`_kflct__fondsRefCode`, `_kflct__accessionNumber`) resolve t
 ## URC Boxes
 Projects dealing with analog materials will typically process records stored in [[URC Box]]es already registered in the AIS as backlog.
 
-The `Processing Project` table provides an interface for displaying all [[URC Box]]es registered to the [[Accession]]s entered by the archivists in the `accessions__list` field.
+The `Processing Project` table provides an interface for displaying all [[URC Box]]es registered to the [[Accessions|Accession]] entered by the archivists in the `accessions__list` field.
 - The archivist selects the boxes that are processed as part of the current project to register them as "removed".
 
 Removal runs a script that updates fields across several AIS tables.
@@ -47,9 +47,9 @@ Removal runs a script that updates fields across several AIS tables.
 
 ## Containers, Objects, AIPs
 Projects create new entities that need to be registered in the AIS:
-- [[Container]]s for storing the rehoused materials (e.g. textual records, photographs, audiocassettes).
-- [[Object]]s for registering analog audio and audio-visual items (e.g. audiocassettes), as well as retained digital storage devices (e.g. DVDs).
-- [[AIP]]s for born-digital transfers and / or digitized materials processed through Archivematica.
+- [[Containers|Container]] for storing the rehoused materials (e.g. textual records, photographs, audiocassettes).
+- [[Objects|Object]] for registering analog audio and audio-visual items (e.g. audiocassettes), as well as retained digital storage devices (e.g. DVDs).
+- [[AIPs|AIP]] for born-digital transfers and / or digitized materials processed through Archivematica.
 
 The `ProcessingProject` table provides an interface for creating these new records and automatically linking them to the project (through the project ID).
 
@@ -67,6 +67,7 @@ The interface provides a button for registering inputs (`URC Boxes`) and outputs
 
 Based on its `ProcessingStats` entries, the project record presents a statistical comparison of extents before and after processing and percentage change.
 
+## Entity Relationship Diagram
 ![](https://github.com/SFU-Archives/ais-database/blob/main/diagrams/processing-project.png)
 
 `Last updated: Dec 1, 2023`
