@@ -18,7 +18,7 @@ When you process an [[Accession]] you need to update its `Status` information.
 ## Accessions tab
 The **Accessions** tab displays in table form all [[Accessions|Accession]] that were listed in the `Accessions` field on the **Identity** tab.
 
-The `Status` and `Date processed` columns can be directly edited.
+The `Status` and `Date processed` columns can be directly edited (signalled by the asterisk `*` in the column header).
 
 ### Status
 Indicate whether the [[Accession]] has been partially or fully processed.
