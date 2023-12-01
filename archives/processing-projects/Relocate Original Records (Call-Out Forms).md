@@ -25,6 +25,8 @@ Print two copies for each call-out:
 
 You can print individual forms by clicking the `Print` icon in the list entry or print all by clicking the `Print all` button in the table footer.
 
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-call-outs.png)
+
 ## Data entry fields
 `Type of form`
 - Use "Re-location"
@@ -51,9 +53,6 @@ You can print individual forms by clicking the `Print` icon in the list entry or
 `Note`
 - Any other relevant information.
 
-## Screenshot
-![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-call-outs.png)
-
-![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-call-outs-add.png)
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-call-out-add.png)
 
 `Last updated: Dec 1, 2023`
