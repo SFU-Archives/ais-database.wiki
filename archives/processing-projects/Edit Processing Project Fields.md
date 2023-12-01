@@ -1,7 +1,7 @@
 **Sections:**
 - [[Processing Project]]
-- **Create a New Processing Project Record**
-- [[Edit Processing Project Fields]]
+- [[Create a New Processing Project Record]]
+- **Edit Processing Project Fields**
 - [[Update Accession Status]]
 - [[Remove Processed URC Boxes]]
 - [[Create New Storage Records (Outputs)]]
@@ -11,40 +11,84 @@
 - [[Processing Project: Reports and Actions]]
 - [[Processing Project: Database Structure]]
 
-## Create new record
-You can create a new [[Processing Project]] record from the **Archives Module Home** screen or from any Project **View** or **List** screen. Either of these starting points will take you to a dedicated **Data Entry** screen.
+From the **Home** screen, click a [[Processing Project]] to navigate to the full record on the **View screen**. Editable fields are found on the [Identity tab](#identity-tab) and the [Notes tab](#notes-tab).
 
-From the Archives module **Home** screen:
-- Click the `Processing projects` tab.
-- Click the `+ New project` button below the filter portal in the lower right corner of the screen.
+## Identity tab
+The **Identity tab** provides in the centre pane fields for describing the project; and in the right sidebar statistical summary fields.
 
-From any project **View** or **List** screen:
-- Click the `+` icon in the `NavBar` along the top of the screen.
+### Processing project ID
+Unique serial number automatically assigned by the database on record creation in the form "PPR-x".
+- Field cannot be directly edited and should not be changed, as it is used to establish relationship to records in other database tables.
 
-![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-create.png)
+### Fonds affected
+List all fonds processed as part of the project.
+- Enter the full fonds number, including F- prefix.
+- Typically a Project only applies to one fonds, but there may be several, e.g. if the archivist decides that an accession in fact includes records that belong in different fonds.
+- If there are multiple fonds, use commas to separate entries, e.g. "F-10, F-291".
 
-## Data entry screen
-The **Data entry** screen gives the core set of required fields for a [[Processing Project]] record.
-- `Name`
-- `Fonds affected`
-- `Accessions`
-- `Description`
-- `Archivist responsible`
-- `Date started`
+### Accessions
+List all accessions processed by the project.
+- Enter the number in the form "YYYY-NNN".
+- If there are multiple accessions, use commas to separate entries.
 
-See [[Edit Processing Project Fields]] for field descriptions / guidance.
+Click the `Edit` icon (pencil) for an interface that allows you to select / add accessions.
+- The popover shows all unprocessed `Accessions` registered to the fonds listed in `Fonds affected` field.
+- Select an `Accession` and it will be added to the list.
+- Greyed out entries have already been added.
 
-The sidebar on the right (`Select accessions to add`) shows all [[Accession]] records registered to the [[Fonds]] listed in the `Fonds affected` field.
-- Click an [[Accession]] to add it to the list in the `Accessions` field.
-- [[Accession]]s will be grey-out when they have been added to the `Accessions` field.
+### Description
+Provide a brief description of the project.
 
-To complete data entry, click the `Done` button in the top right corner of the screen.
-- The **Data entry** window will close and you will be routed to the new record on its standard View screen.
+### Archivist responsible
+Name of the Archives' staff responsible for processing project.
 
-To quit the process without creating a new record, click the `Cancel` button.
-- You will be prompted to confirm your request; click `OK`.
-- The **Data entry** window will close and you will be returned to your previous location in the system, no new record will be created.
+### Date started
+Date the project started.
 
-![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-data-entry.png)
+### Date completed
+Date the project was completed.
+
+### Status
+Current status of the project
+- "In progress" or "Completed".
+
+Click the `Mark Completed` button to update the `Status` and `Date completed` fields with "Completed" and current date respectively.
+
+### Statistical summary fields (sidebar)
+- The sidebar on the right shows a high-level summary, comparing extent received with final outputs for both analog and digital records.
+- These totals derive from the values registered on the **Stats** tab.
+
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-identity.png)
+
+## Notes tab
+Data entered in the **Notes tab** will appear in the *Processing Report* for the fonds collection file. The *Processing Report* is intended to convey information beyond what is in the finding aid in order to aid future archivists in managing the fonds and understanding past management actions.
+- Ideally, much of this information is already in the AtoM archival description, but some of it may not appropriate for public dissemination (too detailed, internal or confidential).
+- Generally do not repeat information that is included in the finding aid.
+- It is fine to leave fields blank if there is no need for them.
+
+### Appraisal
+Discuss appraisal issues and how they were resolved.
+- Document materials not selected during processing (destroyed or returned to donor).
+
+### Transfer
+Typically used only with digital materials.
+- Discuss issues relating to the transfer of the materials (e.g. scripts used to export data from their native systems).
+
+### Arrangement
+Give information about the rationale for arrangement decisions if more information is needed beyond the **Note on arrangement** in the finding aid.
+
+### Preservation
+Document conservation actions undertaken on specific materials and flag conditions that require monitoring or may need future actions.
+
+### Rights
+Use for information relating to access restrictions or copyright, again only if it goes beyond what is already in the finding aid.
+
+### Exhibits
+Highlight materials that could be used in phyiscal or virtual exhibits.
+
+### General note
+Any other relevant information.
+
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-notes.png)
 
 `Last updated: Dec 1, 2023`
