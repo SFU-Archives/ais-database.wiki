@@ -11,10 +11,11 @@
 - [[Processing Project: Reports and Actions]]
 - [[Processing Project: Database Structure]]
 
+## Update Accession status
 When you process an [[Accession]] you need to update its `Status` information.
 - This can be done directly from the **Accessions** tab on the [[Processing Project]] record.
 
-## Accessions table
+## Accessions tab
 The **Accessions** tab displays in table form all [[Accessions|Accession]] that were listed in the `Accessions` field on the **Identity** tab.
 
 The `Status` and `Date processed` columns can be directly edited.
