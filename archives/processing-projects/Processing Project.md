@@ -17,4 +17,4 @@ In this section:
 - [[Processing Projects: Reports and Actions]]
 - [[Processing Projects: Database Structure]]
 
-`Last updated: Dec 1, 2023'
+`Last updated: Dec 1, 2023`

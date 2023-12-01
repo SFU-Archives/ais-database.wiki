@@ -6,19 +6,19 @@ The **Archives Information System (AIS)** is an in-house custom FileMaker databa
 The **Archives module** supports the accessioning of new transfers; registration and management of archival fonds and collections; arrangement and description of backlog holdings; management of research inquiries; access and copyright review; tracking of researcher products; and searching on photographs.
 - [[Accessions]]
 - [[Fonds]]
-- [[Processing Projects]]
+- [[Processing Project]]
 - [[Inquiries]]
-- [[Informal Access Reviews]]
-- [[Block Reviews]]
-- [[Researcher Products]]
+- [[Informal Access Review]]
+- [[Block Review]]
+- [[Researcher Product]]
 - [[Photo Index]]
 
 ## Records management module
 The **Records Management module** supports the creation of Records Retention Schedules and Disposal Authorities (RRSDAs); registration and description of Personal Information Banks (PIBs); management of University Records Centre (URC) transfers, retrievals, and disposals; and provision of advice to SFU departments on RM matters.
-- [[RRSDAs]]
-- [[PIBs]]
-- [[URC Transfers]]
-- [[URC Disposals]]
+- [[RRSDA]]
+- [[PIB]]
+- [[URC Transfer]]
+- [[URC Disposal]]
 - [[RM Advice]]
 
 ## FIPPA module

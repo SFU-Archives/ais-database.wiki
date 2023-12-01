@@ -17,7 +17,7 @@
   <details>
     <summary>Processing Projects</summary>
 
-- [[Processing Projects: Overview]]
+- [[Processing Project]]
 - [[Create a New Processing Project Record]]
 - [[Edit Processing Project Fields]]
 - [[Update Accession Status]]
@@ -26,8 +26,8 @@
 - [[Relocate Original Records (Call-Out Forms)]]
 - [[Create Clamshell Box Dividers]]
 - [[Generate Processing Project Statistics]]
-- [[Processing Projects: Reports and Actions]]
-- [[Processing Projects: Database Structure]]
+- [[Processing Project: Reports and Actions]]
+- [[Processing Project: Database Structure]]
 
   </details>
 
