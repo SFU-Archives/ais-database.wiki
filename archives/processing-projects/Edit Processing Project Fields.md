@@ -20,6 +20,9 @@ The **Identity tab** provides in the centre pane fields for describing the proje
 Unique serial number automatically assigned by the database on record creation in the form "PPR-x".
 - Field cannot be directly edited and should not be changed, as it is used to establish relationship to records in other database tables.
 
+### Name
+Enter a brief descriptive name for the project.
+
 ### Fonds affected
 List all fonds processed as part of the project.
 - Enter the full fonds number, including F- prefix.
