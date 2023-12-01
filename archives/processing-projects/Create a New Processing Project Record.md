@@ -35,4 +35,6 @@ To quit the process without creating a new record, click the `Cancel` button.
 
 ![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-data-entry.png)
 
+[[Processing Project]] | [[Create a New Processing Project Record]] | [[Edit Processing Project Fields]] | [[Update Accession Status]] | [[Remove Processed URC Boxes]] | [[Create New Storage Records (Outputs)]] | [[Relocate Original Records (Call-Out Forms)]] | [[Create Clamshell Box Dividers]] | [[Generate Processing Project Statistics]] | [[Processing Project: Reports and Actions]] | [[Processing Project: Database Structure]]
+
 `Last updated: Dec 1, 2023`
