@@ -9,7 +9,7 @@ From the Archives module **Home** screen:
 From any project **View** or **List** screen:
 - Click the `+` icon in the `NavBar` along the top of the screen.
 
-![]()
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-create.png)
 
 ## Data entry screen
 The **Data entry** screen gives the core set of required fields for a [[Processing Project]] record.
@@ -17,9 +17,14 @@ The **Data entry** screen gives the core set of required fields for a [[Processi
 - `Fonds affected`
 - `Accessions`
 - `Description`
-- `Archivist responsible / Date started`
+- `Archivist responsible`
+- `Date started`
 
 See [[Edit Processing Project Fields]] for field descriptions / guidance.
+
+The sidebar on the right (`Select accessions to add`) shows all [[Accession]] records registered to the [[Fonds]] listed in the `Fonds affected` field.
+- Click an [[Accession]] to add it to the list in the `Accessions` field.
+- [[Accession]]s will be grey-out when they have been added to the `Accessions` field.
 
 To complete data entry, click the `Done` button in the top right corner of the screen.
 - The **Data entry** window will close and you will be routed to the new record on its standard View screen.
@@ -27,5 +32,7 @@ To complete data entry, click the `Done` button in the top right corner of the s
 To quit the process without creating a new record, click the `Cancel` button.
 - You will be prompted to confirm your request; click `OK`.
 - The **Data entry** window will close and you will be returned to your previous location in the system, no new record will be created.
+
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-data-entry.png)
 
 `Last updated: Dec 1, 2023`
