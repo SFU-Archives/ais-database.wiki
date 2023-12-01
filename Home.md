@@ -3,7 +3,7 @@ The **Archives Information System (AIS)** is an in-house custom FileMaker databa
 - Modules: [Archives](#archives-module) | [Records management](#records-management-module) | [FIPPA](#fippa-module) | [Repository](#repository-module) | [Authority control](#authority-control-module) | [Office administration](#office-administration-module)
 
 ## Archives module
-The **Archives module** supports accessioning new transfers, registration and management of archival fonds, processing of backlog holdings, management of research inquiries, access and copyright review, tracking of researcher products, and searching photograph indexes.
+The **Archives module** supports the accessioning of new transfers; registration and management of archival fonds and collections; arrangement and description of backlog holdings; management of research inquiries; access and copyright review; tracking of researcher products; and searching on photographs.
 - [[Accessions]]
 - [[Fonds]]
 - [[Processing Projects]]
@@ -14,15 +14,24 @@ The **Archives module** supports accessioning new transfers, registration and ma
 - [[Photo Index]]
 
 ## Records management module
-The **Records Management module** supports the creation of Records Retention Schedules and Disposal Authorities (RRSDAs), registration and description of Personal Information Banks (PIBs), management of transfers, retrievals, and disposals to / from the University Records Centre (URC), and provision of advice to SFU departments on RM matters.
+The **Records Management module** supports the creation of Records Retention Schedules and Disposal Authorities (RRSDAs); registration and description of Personal Information Banks (PIBs); management of University Records Centre (URC) transfers, retrievals, and disposals; and provision of advice to SFU departments on RM matters.
+- [[RRSDAs]]
+- [[PIBs]]
+- [[URC Transfers]]
+- [[URC Disposals]]
+- [[RM Advice]]
 
 ## FIPPA module
+The **FIPPA module** supports the management of formal access requests under BC's *Freedom of Information and Protection of Privacy Act*; management of privacy breaches and complaints at the university; and provision of advice to SFU departments relating to access and privacy.
 
 ## Repository module
+The **Repository module** supports the management of locations, boxes and objects in the Archives' storage facilities; registration and tracking of Archival Information Packages (AIPs) ingested to the Archives' digital repository; and the management of detachable storage media devices, their contents and availability for use.
 
 ## Authority control module
+The **Authority control module** supports the management of names used throughout the system (authorized names, previous names, name variants); and the creation of taxonomies of controlled terms for use throughout the system.
 
 ## Office administration module
+The **Office Administration module** supports the creation of staff workplans; tracking of stat holidays (used in the FIPPA module to calculate due dates); printing labels; and tracking service events for statistical purposes.
 
 `Last updated: Dec 1, 2023`
 
