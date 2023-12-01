@@ -25,7 +25,7 @@ From any project **View** or **List** screen:
 
 ## Data entry screen
 The **Data entry** screen gives the core set of required fields for a [[Processing Project]] record.
-- [[Edit Processing Project Fields#name|Name]]
+- [Name](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#name)
 - [[Edit Processing Project Fields#fonds-affected|Fonds affected]]
 - [[Edit Processing Project Fields#accessions|Accessions]]
 - [[Edit Processing Project Fields#description|Description]]
