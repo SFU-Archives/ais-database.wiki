@@ -15,6 +15,7 @@
 
   <details>
     <summary>Processing Projects</summary>
+
     - [[Overview|Processing Projects: Overview]]
     - [[Create Records|Processing Projects: Create Records]]
     - [[Edit Records (Fields)|Processing Projects: Edit Records (Fields)]]
@@ -25,6 +26,7 @@
     - [[Create Clamshell Box Dividers|Processing Projects: Create Clamshell Box Dividers]]
     - [[Generate Project Statistics|Processing Projects: Generate Project Statistics]]
     - [[Database StructureProcessing Projects: Database Structure]]
+
   </details>
 
   <details>
@@ -50,35 +52,22 @@
 </details>
 
 <details>
-  <summary><h3>RM Module</h3></summary>
+  <summary><h4>RM Module</h4></summary>
 </details>
 
 <details>
-  <summary><h3>FIPPA Module</h3></summary>
+  <summary><h4>FIPPA Module</h4></summary>
 </details>
 
 <details>
-  <summary><h3>Repository Module</h3></summary>
-
-- [[Ingest Guidelines: Overview]]
-- [[Start a Transfer]]
-- [[Decision Points]]
-- [[Update AIS]]
-- [[Archivematica Errors]]
-
+  <summary><h4>Repository Module</h4></summary>
 </details>
 
 <details>
-  <summary><h3>Authority control module</h3></summary>
-
-- [[Overview|Processing Configurations: Overview]]
-- [[Default Processing Config|Default Processing Configuration]]
-- [[Standardized Processing Configs|Standardized Processing Configurations]]
-- [[Customized Processing Configs|Customized Processing Configurations]]
-- [[Decision Tree (download)|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/decision-tree-processing-configs.png]]
+  <summary><h4>Authority control module</h4></summary>
 
 </details>
 
 <details>
-  <summary><h3>Office admin module</h3></summary>
+  <summary><h4>Office admin module</h4></summary>
 </details>
