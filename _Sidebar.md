@@ -10,22 +10,22 @@
   </details>
 
   <details>
-    <summary>Fonds]]</summary>
+    <summary>Fonds</summary>
   </details>
 
   <details>
     <summary>Processing Projects</summary>
 
-    - [[Overview|Processing Projects: Overview]]
-    - [[Create Records|Processing Projects: Create Records]]
-    - [[Edit Records (Fields)|Processing Projects: Edit Records (Fields)]]
-    - [[Update Accession Status|Processing Projects: Update Accession Status]]
-    - [[Remove Processed URC Boxes|Processing Projects: Remove Processed URC Boxes]]
-    - [[Create New Storage Records (Outputs)|Processing Projects: Create New Storage Records]]
-    - [[Relocate Original Records (Call-Out Forms)|Processing Projects: Relocate Original Records]]
-    - [[Create Clamshell Box Dividers|Processing Projects: Create Clamshell Box Dividers]]
-    - [[Generate Project Statistics|Processing Projects: Generate Project Statistics]]
-    - [[Database StructureProcessing Projects: Database Structure]]
+- [[Overview|Processing Projects: Overview]]
+- [[Create Records|Processing Projects: Create Records]]
+- [[Edit Records (Fields)|Processing Projects: Edit Records (Fields)]]
+- [[Update Accession Status|Processing Projects: Update Accession Status]]
+- [[Remove Processed URC Boxes|Processing Projects: Remove Processed URC Boxes]]
+- [[Create New Storage Records (Outputs)|Processing Projects: Create New Storage Records]]
+- [[Relocate Original Records (Call-Out Forms)|Processing Projects: Relocate Original Records]]
+- [[Create Clamshell Box Dividers|Processing Projects: Create Clamshell Box Dividers]]
+- [[Generate Project Statistics|Processing Projects: Generate Project Statistics]]
+- [[Database StructureProcessing Projects: Database Structure]]
 
   </details>
 
