@@ -23,7 +23,7 @@ The `Status` and `Date processed` columns can be directly edited.
 ### Status
 Indicate whether the [[Accession]] has been partially or fully processed.
 
-### Date
+### Date processed
 Enter the date the [[Accession]] was processed.
 
 ![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-accessions.png)
