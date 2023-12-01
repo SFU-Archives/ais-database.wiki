@@ -17,16 +17,16 @@
   <details>
     <summary>Processing Projects</summary>
 
-- [[Overview|Processing Projects: Overview]]
-- [[Create Records|Processing Projects: Create Records]]
-- [[Edit Records (Fields)|Processing Projects: Edit Records (Fields)]]
-- [[Update Accession Status|Processing Projects: Update Accession Status]]
-- [[Remove Processed URC Boxes|Processing Projects: Remove Processed URC Boxes]]
-- [[Create New Storage Records (Outputs)|Processing Projects: Create New Storage Records]]
-- [[Relocate Original Records (Call-Out Forms)|Processing Projects: Relocate Original Records]]
-- [[Create Clamshell Box Dividers|Processing Projects: Create Clamshell Box Dividers]]
-- [[Generate Project Statistics|Processing Projects: Generate Project Statistics]]
-- [[Database StructureProcessing Projects: Database Structure]]
+- [[Processing Projects: Overview]]
+- [[Create a New Processing Project Record]]
+- [[Edit Processing Project Fields]]
+- [[Update Accession Status]]
+- [[Remove Processed URC Boxes]]
+- [[Create New Storage Records (Outputs)]]
+- [[Relocate Original Records (Call-Out Forms)]]
+- [[Create Clamshell Box Dividers]]
+- [[Generate Processing Project Statistics]]
+- [[Processing Projects: Database Structure]]
 
   </details>
 
