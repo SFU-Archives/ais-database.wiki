@@ -49,6 +49,7 @@ On the **Location** tab of the [[URC Box]] record, click the `Edit` icon (pencil
 Click the `Location` field in the list to navigate to the [[Location]] record.
 - On the **Identity** tab of the [[Location]] record, update the `Status` field if required (e.g. change to "Full").
 
+## Screenshot
 ![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-urc-boxes.png)
 
 `Last updated: Dec 1, 2023`
