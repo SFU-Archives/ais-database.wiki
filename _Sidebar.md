@@ -1,9 +1,10 @@
+
 ## Archives Information System<br>Table of Contents
 
 [[Home]]
 
 <details>
-  <summary><h4>Archives Module</h4></summary>
+  <summary><b>Archives Module</b></summary>
 
   <details>
     <summary>Accessions</summary>
@@ -52,22 +53,22 @@
 </details>
 
 <details>
-  <summary><h4>RM Module</h4></summary>
+  <summary><b>RM Module</b></summary>
 </details>
 
 <details>
-  <summary><h4>FIPPA Module</h4></summary>
+  <summary><b>FIPPA Module</b></summary>
 </details>
 
 <details>
-  <summary><h4>Repository Module</h4></summary>
+  <summary><b>Repository Module</b></summary>
 </details>
 
 <details>
-  <summary><h4>Authority control module</h4></summary>
+  <summary><b>Authority control module</b></summary>
 
 </details>
 
 <details>
-  <summary><h4>Office admin module</h4></summary>
+  <summary><b>Office admin module</b></summary>
 </details>
