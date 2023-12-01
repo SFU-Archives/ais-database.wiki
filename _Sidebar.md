@@ -50,26 +50,24 @@
     <summary>Photo Index</summary>
   </details>
 
-  </details>
+</details>
 
-  <details>
-    <summary><b>RM Module</b></summary>
-  </details>
+<details>
+  <summary><b>RM Module</b></summary>
+</details>
 
-  <details>
-    <summary><b>FIPPA Module</b></summary>
-  </details>
+<details>
+  <summary><b>FIPPA Module</b></summary>
+</details>
 
-  <details>
-    <summary><b>Repository Module</b></summary>
-  </details>
+<details>
+  <summary><b>Repository Module</b></summary>
+</details>
 
-  <details>
-    <summary><b>Authority control module</b></summary>
-  </details>
+<details>
+  <summary><b>Authority control module</b></summary>
+</details>
 
-  <details>
-    <summary><b>Office admin module</b></summary>
-  </details>
-
+<details>
+  <summary><b>Office admin module</b></summary>
 </details>
