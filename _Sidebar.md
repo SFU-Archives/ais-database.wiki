@@ -3,18 +3,18 @@
 [[Home]]
 
 <details>
-  <summary><h3>Archives Module</h3></summary>
+  <summary><h4>Archives Module</h4></summary>
 
   <details>
-    <summary>[[Accessions]]</summary>
+    <summary>Accessions</summary>
   </details>
 
   <details>
-    <summary>[[Fonds]]</summary>
+    <summary>Fonds]]</summary>
   </details>
 
   <details>
-    <summary>[[Processing Projects]]</summary>
+    <summary>Processing Projects</summary>
     - [[Overview|Processing Projects: Overview]]
     - [[Create Records|Processing Projects: Create Records]]
     - [[Edit Records (Fields)|Processing Projects: Edit Records (Fields)]]
@@ -28,23 +28,23 @@
   </details>
 
   <details>
-    <summary>[[Inquiries]]</summary>
+    <summary>Inquiries</summary>
   </details>
 
   <details>
-    <summary>[[Informal Access Reviews]]</summary>
+    <summary>Informal Access Reviews</summary>
   </details>
 
   <details>
-    <summary>[[Block Reviews]]</summary>
+    <summary>Block Reviews</summary>
   </details>
 
   <details>
-    <summary>[[Research Products]]</summary>
+    <summary>Research Products</summary>
   </details>
 
   <details>
-    <summary>[[Photo Index]]</summary>
+    <summary>Photo Index</summary>
   </details>
 
 </details>
