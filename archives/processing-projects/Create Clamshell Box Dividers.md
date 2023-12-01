@@ -42,4 +42,6 @@ You can print individual forms by clicking the `Print` icon in the list entry or
 `Note`
 - Any other relevant information.
 
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/processing-project-divider-add.png)
+
 `Last updated: Dec 1, 2023`
