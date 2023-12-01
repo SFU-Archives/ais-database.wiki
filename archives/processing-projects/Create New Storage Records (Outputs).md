@@ -12,7 +12,7 @@
 - [[Processing Project: Database Structure]]
 
 ## Outputs
-Use the **Outputs tab** to create new archival `Containers`, `Objects` and `AIPs` as outputs of the processing project.
+Use the **Outputs tab** to create new archival [[Container]], [[Object]] and [[AIP]] records as outputs of the processing project.
 
 You can create these new records from their respective AIS tables / screens, but by creating them here they will be linked automatically to the processing project and allow you to easily generate processing stats.
 
