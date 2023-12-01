@@ -26,11 +26,11 @@ From any project **View** or **List** screen:
 ## Data entry screen
 The **Data entry** screen gives the core set of required fields for a [[Processing Project]] record.
 - [Name](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#name)
-- [[Edit Processing Project Fields#fonds-affected|Fonds affected]]
-- [[Edit Processing Project Fields#accessions|Accessions]]
-- [[Edit Processing Project Fields#description|Description]]
-- [[Edit Processing Project Fields#archivist-responsible|Archivist responsible]]
-- [[Edit Processing Project Fields#date-started|Date started]]
+- [Fonds affected](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#fonds-affected)
+- [Accessions](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#accessions)
+- [Description](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#description)
+- [Archivist responsible](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#archivist-responsible)
+- [Date started](https://github.com/SFU-Archives/ais-database/wiki/Edit-Processing-Project-Fields#date-started)
 
 See [[Edit Processing Project Fields]] for field descriptions / guidance.
 
