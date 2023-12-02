@@ -31,6 +31,9 @@ To add stats manually, click the `Add stats manually` button in the portal foote
 `Phase`
 - Indicates whether the material represents input ("before processing") or output ("after processing").
 
+`Type of stat`
+- Defaults to "Manually added"
+
 `Type of material`
 - Use the drop-down list to indicate the type of material.
 - Select `Other...` if none of the options seems appropriate and enter a brief descriptor.
