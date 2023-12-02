@@ -5,7 +5,7 @@
 - [[Update Accession Status]]
 - [[Remove Processed URC Boxes]]
 - [[Create New Storage Records (Outputs)]]
-- [[Relocate Original Records (Call-Out Forms]]
+- [[Relocate Original Records (Call-Out Forms)]]
 - **Create Clamshell Box Dividers**
 - [[Generate Processing Project Statistics]]
 - [[Processing Project: Reports and Actions]]
