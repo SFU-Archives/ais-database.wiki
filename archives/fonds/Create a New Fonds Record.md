@@ -27,13 +27,13 @@ The **Data Entry** screen has two tabs: **Identity** and **Add index terms**.
 
 ### Identity tab
 This tab gives the core set of required field for a Fonds record. See the field descriptions on the [[Edit Fonds Fields]] page for detailed guidance.
-- Reference code
-- Title
-- Creator
-- Type of holding
-- Type of creator
-- Relation to SFU
-- Status
+- [Reference code](#reference-code)
+- [Title](#title)
+- [Creator](#creator)
+- [Type of holding](#type-of-holding)
+- [Type of creator](#type-of-creator)
+- [Relation to SFU](#relation-to-sfu)
+- [Status](#status)
 
 **Notes:**
 - A red arrow icon next to a field indicates a mandatory field not yet completed (arrow will disappear when a value is entered).
