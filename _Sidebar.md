@@ -11,6 +11,7 @@
 
 <details>
 <summary>Fonds</summary>
+
 - [[Fonds]]
 - [[Create a New Fonds Record]]
 - [[Edit Fonds Fields]]
@@ -24,6 +25,7 @@
 
 <details>
 <summary>Processing Projects</summary>
+
 - [[Processing Project]]
 - [[Create a New Processing Project Record]]
 - [[Edit Processing Project Fields]]
