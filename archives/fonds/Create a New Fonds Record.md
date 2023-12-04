@@ -63,10 +63,9 @@ To quit the process without creating a new record, click the `Cancel` button.
 - You will be prompted to confirm your request; click `OK`.
 - The **Data Entry** window will close and you will be returned to your previous location in the system, no new record will be created.
 
-##Screenshots
+## Screenshots
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-create.png)
 
-| Create new Fonds             |  Data Entry screen |
-|:-------------------------:|:-------------------------:|
-![](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-create.png)  |  ![](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-data-entry.png) |
+![](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-data-entry.png)
 
 `Last updated: Dec 4, 2023`
