@@ -21,6 +21,6 @@ Note that AIS Fonds records contains minimal descriptive data. The Archives uses
 - [[Fonds: Reports and Actions]]
 - [[Fonds: Database Structure]]
 
-![Fonds Home page]()
+![Fonds Home page](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-home.png)
 
 `Last updated: Dec 4, 2023`
