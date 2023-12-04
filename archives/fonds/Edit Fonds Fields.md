@@ -82,8 +82,8 @@ To add a new entry, click the `+ Add index` button at the bottom of the portal; 
 - The `Propose new term` button opens the Archives' internal wiki in a web browser window where you can suggest new terms.
 
 ## Screenshots
-![](Fonds identity tab)
+![Fonds identity tab](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-edit.png)
 
-![](Add index terms to a fonds)
+![Add index terms to a fonds](https://github.com/SFU-Archives/ais-database/blob/main/images/fonds/fonds-index-term.png)
 
 `Last updated: Dec 4, 2023`
