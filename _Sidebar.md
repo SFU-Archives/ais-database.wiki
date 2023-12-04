@@ -12,6 +12,17 @@
 
   <details>
     <summary>Fonds</summary>
+
+- [[Fonds]]
+- [[Create a New Fonds Record]]
+- [[Edit Fonds Fields]]
+- [[View Related Records (Fonds)]]
+- [[Assess Fonds Backlog]]
+- [[Register Finding Aid Revisions]]
+- [[Flag Actions for Follow-up (Fonds)]]
+- [[Fonds: Reports and Actions]]
+- [[Fonds: Database Structure]]
+
   </details>
 
   <details>
