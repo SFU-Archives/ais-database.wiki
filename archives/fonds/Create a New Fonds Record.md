@@ -27,13 +27,13 @@ The **Data Entry** screen has two tabs: **Identity** and **Add index terms**.
 
 ### Identity tab
 This tab gives the core set of required field for a Fonds record. See the field descriptions on the [[Edit Fonds Fields]] page for detailed guidance.
-- [Reference code](#reference-code)
-- [Title](#title)
-- [Creator](#creator)
-- [Type of holding](#type-of-holding)
-- [Type of creator](#type-of-creator)
-- [Relation to SFU](#relation-to-sfu)
-- [Status](#status)
+- [Reference code](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#reference-code)
+- [Title](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#title)
+- [Creator](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#creator)
+- [Type of holding](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#type-of-holding)
+- [Type of creator](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#type-of-creator)
+- [Relation to SFU](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#relation-to-sfu)
+- [Status](https://github.com/SFU-Archives/ais-database/wiki/Edit-Fonds-Fields#status)
 
 **Notes:**
 - A red arrow icon next to a field indicates a mandatory field not yet completed (arrow will disappear when a value is entered).
