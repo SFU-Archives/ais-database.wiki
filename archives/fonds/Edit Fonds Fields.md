@@ -1,7 +1,7 @@
 **Sections**
 - [[Overview|Fonds]]
 - [[Create a New Fonds Record]]
-- [[Edit Fonds Fields]]
+- **Edit Fonds Fields**
 - [[View Related Records (Fonds)]]
 - [[Assess Fonds Backlog]]
 - [[Register Finding Aid Revisions]]
